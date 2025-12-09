@@ -1,0 +1,24 @@
+<resources>
+
+    <color name="primary">#6200EE</color>
+    <color name="bg">#F5F5F5</color>
+
+    <color name="inputStroke">#CCCCCC</color>
+
+    <color name="cardBg">#FFFFFF</color>
+    <color name="cardStroke">#E0E0E0</color>
+
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="textPrimary">#212121</color>
+    <color name="deleteRed">#E53935</color>
+
+</resources>
